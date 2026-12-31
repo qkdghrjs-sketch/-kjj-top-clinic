@@ -30,6 +30,19 @@ const POPUPS = [
     replaceExpiresAt: null as Date | null,
     highlight: false,
   },
+  // 2026-12-31 병원 요청(홍지수님 웍스): 기숙사 입소 전 결핵검진 포스터 — 게시 기간을 받지 않아 expiresAt 없음 (내릴 때 날짜만 넣으면 됨)
+  {
+    id: "popup2612_dorm_tb",
+    storageKey: "popup2612_dorm_tb_hidden_date",
+    src: "/images/popup-2612-dorm-tb.webp",
+    alt: "신입생·재학생 기숙사 입소 전 결핵검진 — 검진 비용 20,000원, 당일 결과 발급, 검사 항목 흉부 X-ray 검사. 검진 문의 02-2698-8880",
+    expiresAt: null as Date | null,
+    replaceSrc: null as string | null,
+    replaceAlt: null as string | null,
+    replaceStorageKey: null as string | null,
+    replaceExpiresAt: null as Date | null,
+    highlight: false,
+  },
   {
     id: "popup1",
     storageKey: "popup_hidden_date",
