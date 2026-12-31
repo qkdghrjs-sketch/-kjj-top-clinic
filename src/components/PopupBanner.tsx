@@ -34,7 +34,7 @@ const POPUPS = [
   {
     id: "popup2612_dorm_tb",
     storageKey: "popup2612_dorm_tb_hidden_date",
-    src: "/images/popup-2612-dorm-tb.webp",
+    src: "/images/popup-2612-dorm-tb-v2.webp",
     alt: "신입생·재학생 기숙사 입소 전 결핵검진 — 검진 비용 20,000원, 당일 결과 발급, 검사 항목 흉부 X-ray 검사. 검진 문의 02-2698-8880",
     expiresAt: null as Date | null,
     replaceSrc: null as string | null,
